@@ -23,17 +23,17 @@ Today I lead product design at NeoTrip as Founding Designer. I build Neo, the AI
 <sub>The part where AI products usually break. I mapped 70 states, 13 of them failures, and built a 382-token design system where a new hotel changes only 14 tokens.</sub>
 </td>
 <td width="50%" valign="top">
-<a href="https://github.com/brenoguerradsgn/senior-eye"><img src="assets/card-senior-eye.png" alt="senior-eye (co-author)" width="100%"></a>
+<a href="https://github.com/brenoguerradsgn/senior-eye"><img src="assets/card-senior-eye.png" alt="senior-eye" width="100%"></a>
 <br>
-<a href="https://github.com/brenoguerradsgn/senior-eye"><strong>senior-eye (co-author)</strong></a><br>
+<a href="https://github.com/brenoguerradsgn/senior-eye"><strong>senior-eye</strong></a><br>
 <sub>A design review skill that catches AI slop in generated interfaces.</sub>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="https://grotesk.brenoguerradesign.com.br"><img src="assets/card-grotesk.png" alt="Grotesk (co-author)" width="100%"></a>
+<a href="https://grotesk.brenoguerradesign.com.br"><img src="assets/card-grotesk.png" alt="Grotesk" width="100%"></a>
 <br>
-<a href="https://grotesk.brenoguerradesign.com.br"><strong>Grotesk (co-author)</strong></a><br>
+<a href="https://grotesk.brenoguerradesign.com.br"><strong>Grotesk</strong></a><br>
 <sub>An AI terminal for agentic design.</sub>
 </td>
 <td width="50%" valign="top">
